@@ -10,10 +10,6 @@
       box-sizing: border-box;
     }
 
-    html {
-      scroll-behavior: smooth;
-    }
-
     body {
       margin: 0;
       font-family: Arial, sans-serif;
@@ -36,7 +32,6 @@
 
     .site-title {
       display: block;
-      margin-bottom: 8px;
       color: #29292e;
       font-size: 28px;
       font-weight: bold;
@@ -44,7 +39,7 @@
     }
 
     .sidebar p {
-      margin: 0 0 30px;
+      margin-bottom: 30px;
       color: #666;
       font-size: 14px;
     }
@@ -61,17 +56,14 @@
       text-decoration: underline;
     }
 
+    nav a[aria-current="page"] {
+      font-weight: bold;
+    }
+
     main {
       margin-left: 270px;
       padding: 48px 6vw;
-      max-width: 1450px;
-    }
-
-    section {
-      margin-bottom: 64px;
-      padding-bottom: 40px;
-      border-bottom: 1px solid #e5e5eb;
-      scroll-margin-top: 24px;
+      max-width: 1400px;
     }
 
     h1 {
@@ -81,17 +73,8 @@
     }
 
     h2 {
-      font-size: 30px;
-      line-height: 1.3;
-    }
-
-    h3 {
-      margin-top: 28px;
-      font-size: 21px;
-    }
-
-    a {
-      color: #6744d8;
+      margin-top: 36px;
+      font-size: 28px;
     }
 
     .intro {
@@ -99,53 +82,31 @@
       color: #595961;
     }
 
-    figure {
-      margin: 24px 0;
+    .project-pages {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+      margin: 28px 0 48px;
     }
 
-    figure img {
+    .project-pages a {
       display: block;
-      width: 100%;
-      height: auto;
+      padding: 20px;
       border: 1px solid #e5e5eb;
       border-radius: 8px;
+      color: #6744d8;
+      text-decoration: none;
     }
 
-    figcaption {
-      margin-top: 10px;
-      color: #666;
-      font-size: 14px;
-    }
-
-    .table-wrap {
-      overflow-x: auto;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 15px;
-    }
-
-    th,
-    td {
-      padding: 12px;
-      border: 1px solid #dedee6;
-      text-align: left;
-      vertical-align: top;
-    }
-
-    th {
+    .project-pages a:hover,
+    .project-pages a:focus {
       background: #f5f6fa;
-    }
-
-    .pending {
-      padding: 16px 20px;
-      background: #f5f6fa;
-      border-left: 4px solid #6744d8;
+      text-decoration: underline;
     }
 
     footer {
+      padding-top: 24px;
+      border-top: 1px solid #e5e5eb;
       color: #666;
       font-size: 14px;
     }
@@ -183,206 +144,57 @@
 
 <body>
   <aside class="sidebar">
-    <a class="site-title" href="#overview">Carnival Teddy</a>
-    <p>Olin College · ENGR2110<br>Fall 2026</p>
+    <a class="site-title" href="./">Carnival Teddy</a>
 
-    <nav aria-label="Project sections">
-      <a href="#overview">Overview</a>
-      <a href="#team">Team</a>
-      <a href="#bom">Bill of Materials</a>
-      <a href="#electrical">Electrical</a>
-      <a href="#mechanical">Mechanical</a>
-      <a href="#software">Software</a>
-      <a href="#prototype">Prototype &amp; Demo</a>
+    <p>
+      Olin College · ENGR2110<br>
+      Fall 2026
+    </p>
+
+    <nav aria-label="Project pages">
+      <a href="./" aria-current="page">Overview</a>
+      <a href="BOM.html">Bill of Materials</a>
+      <a href="Electrical.html">Electrical</a>
+      <a href="Mechanical.html">Mechanical</a>
+      <a href="Software.html">Software</a>
+      <a href="System%20Diagrams.html">System Diagrams</a>
     </nav>
   </aside>
 
   <main>
-    <section id="overview">
-      <h1>Carnival Teddy</h1>
+    <h1>Carnival Teddy</h1>
 
-      <p class="intro">
-        An interactive teddy bear with screen-based games,
-        colorful arcade buttons, and a celebratory wave.
-      </p>
+    <p class="intro">
+      An interactive teddy bear with screen-based games,
+      colorful arcade buttons, and a celebratory wave.
+    </p>
 
-      <h2>Project Overview</h2>
-      <p>
-        Carnival Teddy combines a soft stuffed-animal body
-        with an interactive game system. A Raspberry Pi runs
-        the games and displays them on a non-touchscreen
-        display. Players interact through five physical
-        arcade buttons, and a servo moves Teddy’s arm
-        to celebrate a win.
-      </p>
+    <h2>Project Overview</h2>
 
-      <p>
-        Our project brings together mechanical design,
-        electronics, and software to create a playful,
-        physical game experience.
-      </p>
-    </section>
+    <p>
+      Carnival Teddy combines a soft stuffed-animal body
+      with an interactive game system. A Raspberry Pi runs
+      the games and displays them on a non-touchscreen
+      display. Players interact through five physical
+      arcade buttons, and a servo moves Teddy’s arm
+      to celebrate a win.
+    </p>
 
-    <section id="team">
-      <h2>Team Members</h2>
-      <p class="pending">
-        Add all team members’ names and contributions here.
-      </p>
-    </section>
+    <p>
+      Our project brings together mechanical design,
+      electronics, and software to create a playful,
+      physical game experience.
+    </p>
 
-    <section id="bom">
-      <h2>Bill of Materials</h2>
+    <h2>Explore Our Project</h2>
 
-      <p>
-        Our component list includes the Raspberry Pi,
-        display, arcade buttons, servo, and materials
-        used to construct Teddy’s body.
-      </p>
-
-      <p>
-        <a href="BOM.html">View our Bill of Materials</a>
-      </p>
-
-      <p class="pending">
-        Add the latest complete BOM table and verified
-        project total here before the final website submission.
-      </p>
-
-      <!--
-        Paste the final BOM as an HTML table here.
-        BOM.html links to the existing BOM.md page
-        when it is built by GitHub Pages.
-      -->
-    </section>
-
-    <section id="electrical">
-      <h2>Electrical Architecture</h2>
-
-      <p>
-        The Raspberry Pi connects the game software to
-        the physical inputs and outputs. The five arcade
-        buttons provide player input through GPIO, the
-        display receives video through HDMI, and the
-        servo receives a control signal to move Teddy’s arm.
-      </p>
-
-      <figure>
-        <img
-          src="Eletrical%20Arch%20Diagram%20.jpg"
-          alt="Electrical architecture diagram showing the power and signal connections between the system components">
-        <figcaption>
-          Electrical architecture and component connections.
-        </figcaption>
-      </figure>
-
-      <h3>Power and Signals</h3>
-      <ul>
-        <li>
-          During laptop-powered testing, the laptop
-          supplies power to the Raspberry Pi.
-        </li>
-        <li>
-          The display receives power from the Raspberry Pi
-          and video through HDMI.
-        </li>
-        <li>
-          Five physical buttons connect to Raspberry Pi GPIO.
-          The button LEDs are not used.
-        </li>
-        <li>
-          The servo moves Teddy’s arm in response to
-          commands from the Raspberry Pi.
-        </li>
-      </ul>
-
-      <p class="pending">
-        Update this description and diagram if the final
-        prototype uses a battery or a different power arrangement.
-      </p>
-    </section>
-
-    <section id="mechanical">
-      <h2>Mechanical Architecture</h2>
-
-      <p>
-        Teddy’s fabric exterior and polyester filling
-        form the soft body. A laser-cut board supports
-        the arm mechanism, and a servo provides the
-        movement used for the celebratory wave.
-      </p>
-
-      <figure>
-        <img
-          src="Mechanical%20Arch%20Diagram.jpg"
-          alt="Mechanical architecture diagram of Carnival Teddy">
-        <figcaption>
-          Mechanical structure and arm mechanism.
-        </figcaption>
-      </figure>
-
-      <h3>Design Development</h3>
-      <p class="pending">
-        Add photos of the internal structure and explain
-        how the arm mechanism changed during testing.
-      </p>
-    </section>
-
-    <section id="software">
-      <h2>Software Architecture</h2>
-
-      <p>
-        The Raspberry Pi runs the game software, reads
-        the physical button inputs, and updates the
-        display. When a player wins, the software
-        triggers Teddy’s celebratory arm movement.
-      </p>
-
-      <figure>
-        <img
-          src="Software%20Arch%20Diagram.jpg"
-          alt="Software architecture diagram showing the game flow and interactions">
-        <figcaption>
-          Software structure and game flow.
-        </figcaption>
-      </figure>
-
-      <h3>Game Logic</h3>
-      <p class="pending">
-        Add the games you implemented, the controls for
-        each game, and the main changes made while testing.
-      </p>
-    </section>
-
-    <section id="prototype">
-      <h2>Prototype &amp; Demonstration</h2>
-
-      <h3>Final Product</h3>
-      <p class="pending">
-        Add a photo of the completed Carnival Teddy here.
-      </p>
-
-      <!--
-        Upload your photo to the media folder,
-        then replace the filename and remove this comment:
-
-        <figure>
-          <img src="media/teddy.jpg"
-               alt="Completed Carnival Teddy prototype">
-          <figcaption>Our final prototype.</figcaption>
-        </figure>
-      -->
-
-      <h3>Demonstration Video</h3>
-      <p class="pending">
-        Add a link to your project demonstration video.
-      </p>
-
-      <h3>Results and Reflection</h3>
-      <p class="pending">
-        Describe what worked, the remaining limitations,
-        and what your team would improve next.
-      </p>
-    </section>
+    <div class="project-pages">
+      <a href="BOM.html">Bill of Materials</a>
+      <a href="Electrical.html">Electrical Architecture</a>
+      <a href="Mechanical.html">Mechanical Architecture</a>
+      <a href="Software.html">Software Architecture</a>
+      <a href="System%20Diagrams.html">System Diagrams</a>
+    </div>
 
     <footer>
       Carnival Teddy · Principles of Integrated Engineering ·
