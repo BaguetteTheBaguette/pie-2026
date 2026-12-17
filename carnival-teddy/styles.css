@@ -250,3 +250,44 @@ footer {
   background: #f5f6fa;
   font-weight: bold;
 }
+/* Mechanical page images */
+.mechanical-diagram {
+  margin: 24px 0;
+}
+
+.mechanical-diagram img {
+  width: 100%;
+  height: auto;
+}
+
+.mechanical-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  margin: 28px 0 40px;
+}
+
+.mechanical-gallery figure {
+  flex: 1 1 220px;
+  min-width: 0;
+  max-width: 360px;
+  margin: 0;
+}
+
+.mechanical-gallery img {
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+}
+
+@media (max-width: 600px) {
+  .mechanical-gallery figure {
+    flex-basis: 100%;
+  }
+
+  .mechanical-gallery img {
+    height: auto;
+  }
+}
