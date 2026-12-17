@@ -158,3 +158,45 @@ footer {
     padding: 32px 20px;
   }
 }
+/* Design process image groups */
+.design-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin: 28px 0 36px;
+}
+
+.design-gallery figure {
+  flex: 1 1 180px;
+  min-width: 0;
+  max-width: 300px;
+  margin: 0;
+}
+
+.design-gallery img {
+  width: 100%;
+  height: 260px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.housing-gallery figure {
+  flex-basis: 150px;
+  max-width: 220px;
+}
+
+.housing-gallery img {
+  height: 200px;
+}
+
+@media (max-width: 600px) {
+  .design-gallery figure {
+    flex-basis: 100%;
+  }
+
+  .design-gallery img {
+    height: auto;
+  }
+}
