@@ -200,3 +200,53 @@ footer {
     height: auto;
   }
 }
+/* Bill of Materials */
+.bom-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 24px 0 48px;
+}
+
+.bom-table {
+  width: 100%;
+  min-width: 700px;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.bom-table caption {
+  padding-bottom: 20px;
+  text-align: left;
+  color: #595961;
+}
+
+.bom-table th,
+.bom-table td {
+  padding: 14px;
+  border: 1px solid #dedee6;
+  text-align: left;
+  vertical-align: top;
+}
+
+.bom-table thead {
+  background: #f5f6fa;
+}
+
+.bom-table tbody tr:nth-child(even) {
+  background: #fafafe;
+}
+
+.bom-table a {
+  color: #6744d8;
+}
+
+.bom-table th:last-child,
+.bom-table td:last-child {
+  white-space: nowrap;
+  text-align: right;
+}
+
+.bom-table tfoot {
+  background: #f5f6fa;
+  font-weight: bold;
+}
