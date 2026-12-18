@@ -291,3 +291,39 @@ footer {
     height: auto;
   }
 }
+/* Homepage goals table */
+.goals-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 28px 0 48px;
+}
+
+.goals-table {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: collapse;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.goals-table th,
+.goals-table td {
+  padding: 16px;
+  border: 1px solid #dedee6;
+  text-align: left;
+  vertical-align: top;
+}
+
+.goals-table thead th {
+  background: #f5f6fa;
+}
+
+.goals-table tbody th {
+  width: 18%;
+  color: #6744d8;
+  background: #fafafe;
+}
+
+.goals-table td:nth-of-type(1) {
+  width: 27%;
+}
