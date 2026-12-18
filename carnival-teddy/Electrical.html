@@ -31,11 +31,48 @@
   </aside>
 
   <main>
-    <h1>Electrical</h1>
+    <h1>Electrical Description</h1>
 
-    <img
-      src="Eletrical%20Arch%20Diagram%20.jpg"
-      alt="Electrical Architecture Diagram">
+    <section>
+      <h2>Electrical Architecture</h2>
+
+      <img
+        src="Eletrical%20Arch%20Diagram%20.jpg"
+        alt="Electrical architecture diagram of Carnival Teddy">
+    </section>
+
+    <section>
+      <h2>Wiring Diagram</h2>
+
+      <img
+        src="electrical-wiring.png"
+        alt="Wiring diagram showing the Raspberry Pi, five buttons, breadboard, servo, and LCD screen">
+
+      <p>
+        The electrical subsystem consists of a Raspberry Pi
+        wired to five buttons via the GPIO ports. It is
+        powered by a USB power supply connected to a wall
+        outlet or by a computer, whichever is needed.
+        The Pi is also connected via GPIO to a servo motor,
+        which it powers with a 5V pin. The buttons and ground
+        of the Pi are connected to a breadboard so all the
+        buttons share a common ground. Additionally, the Pi
+        powers an LCD screen via USB and controls its display
+        via HDMI.
+      </p>
+
+      <p>
+        The buttons are Adafruit arcade buttons that also
+        have LEDs we did not use. We soldered wires to the
+        buttons and used female-to-female connectors to
+        wire them to the Pi.
+      </p>
+    </section>
+
+    <footer>
+      Carnival Teddy · Principles of Integrated Engineering ·
+      Olin College of Engineering · Fall 2026
+    </footer>
   </main>
 </body>
 </html>
