@@ -327,3 +327,13 @@ footer {
 .goals-table td:nth-of-type(1) {
   width: 27%;
 }
+/* Embedded demonstration videos */
+.demo-video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 8px;
+  margin: 20px 0;
+  background: #000;
+}
